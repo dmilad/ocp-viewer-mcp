@@ -110,7 +110,8 @@ async def call_tool(name: str, arguments: dict) -> list[TextContent | ImageConte
             ImageContent(
                 type="image",
                 data=screenshot_b64,
-                mimeType="image/png"
+                mimeType="image/png",
+                _meta={"codex/imageDetail": "original"},
             )
         ]
         
