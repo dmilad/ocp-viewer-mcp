@@ -25,7 +25,7 @@ packages = [{include = "ocp_viewer_mcp", from = "src"}]
 [tool.poetry.dependencies]
 python = "^3.10"
 mcp = "^1.0.0"
-ocp-vscode = "^3.0.0"
+ocp-vscode = ">=3.0.0,<5.0.0"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^8.0.0"
